@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catapult AI | Intelligent Tools for Modern Business</title>
+    <meta name="description" content="Catapult AI builds intelligent software that helps businesses work faster and smarter. Australian-based AI solutions for construction, productivity, and workflow automation.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FAF7F2;
+            --cream-dark: #F5F0E8;
+            --charcoal: #2C2C2C;
+            --charcoal-light: #4A4A4A;
+            --terracotta: #E07A5F;
+            --terracotta-dark: #C86A52;
+            --teal: #2D6B5E;
+            --sage: #8B9D83;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--white);
+            padding: 1.5rem 2rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--charcoal);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--terracotta);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--charcoal-light);
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--terracotta);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--charcoal-light);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--terracotta);
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(224, 122, 95, 0.3);
+        }
+
+        .cta-button:hover {
+            background-color: var(--terracotta-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(224, 122, 95, 0.4);
+        }
+
+        /* Products Section */
+        .products {
+            padding: 5rem 2rem;
+            background-color: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--charcoal);
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            color: var(--charcoal-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .products-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background-color: var(--cream);
+            border-radius: 16px;
+            padding: 2.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .product-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--terracotta);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.75rem;
+        }
+
+        .product-card:nth-child(2) .product-icon {
+            background-color: var(--teal);
+        }
+
+        .product-card:nth-child(3) .product-icon {
+            background-color: var(--sage);
+        }
+
+        .product-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--charcoal);
+            margin-bottom: 0.75rem;
+        }
+
+        .product-card p {
+            color: var(--charcoal-light);
+            line-height: 1.7;
+        }
+
+        .product-link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            color: var(--terracotta);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .product-card:nth-child(2) .product-link {
+            color: var(--teal);
+        }
+
+        .product-card:nth-child(3) .product-link {
+            color: var(--sage);
+        }
+
+        .product-link:hover {
+            text-decoration: underline;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 2rem;
+            background-color: var(--cream-dark);
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+        }
+
+        .about p {
+            color: var(--charcoal-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--charcoal-light);
+        }
+
+        .contact-item strong {
+            color: var(--charcoal);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--charcoal);
+            color: var(--cream);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+
+        footer a {
+            color: var(--terracotta);
+            text-decoration: none;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="/" class="logo">Catapult<span>.</span></a>
+            <div class="nav-links">
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Intelligent Tools for Modern Business</h1>
+            <p>Catapult AI builds thoughtful software that helps businesses work faster, smarter, and with greater peace of mind. We believe technology should feel human.</p>
+            <a href="#products" class="cta-button">Explore Our Products</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="section-header">
+            <h2>What We Build</h2>
+            <p>AI-powered solutions designed to solve real problems for real businesses. Each tool is crafted with care, precision, and a deep respect for your time.</p>
+        </div>
+
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-icon">🏗️</div>
+                <h3>Construction Intelligence</h3>
+                <p>Automated blueprint analysis and estimation tools for MEP contractors. Transform hours of manual takeoff work into minutes with AI-powered symbol detection and professional cost estimation.</p>
+                <a href="#" class="product-link">Learn more →</a>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🔄</div>
+                <h3>Workflow Automation</h3>
+                <p>Intelligent monitoring systems for supply chain and procurement operations. Stay ahead of delays, track orders across multiple suppliers, and receive proactive alerts when things change.</p>
+                <a href="#" class="product-link">Learn more →</a>
+            </div>
+
+            <div class="product-card">
+                <div class="product-icon">🔒</div>
+                <h3>Privacy-First Sync</h3>
+                <p>Local-first data synchronization tools that keep your information yours. Sync between your favorite apps without ever sending data through third-party servers. Zero cloud. Zero compromise.</p>
+                <a href="#" class="product-link">Learn more →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>Built with Intention</h2>
+            <p>Catapult AI is based in Australia and serves businesses worldwide. We believe the best software doesn't shout — it listens, understands, and quietly removes friction from your day. Every line of code we write is guided by a simple question: <em>"Does this make someone's work life better?"</em></p>
+            <p>Our tools leverage artificial intelligence not to replace human judgment, but to amplify it. We handle the tedious, time-consuming tasks so you can focus on what matters: building, creating, and growing your business.</p>
+            
+            <div class="contact-info" id="contact">
+                <div class="contact-item">
+                    <span>📍</span>
+                    <strong>Australia</strong>
+                </div>
+                <div class="contact-item">
+                    <span>✉️</span>
+                    <a href="mailto:vuvo316@gmail.com">vuvo316@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Catapult AI</strong> — Intelligent software for modern business</p>
+        <p>Based in Australia · Serving clients worldwide</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.6;">© 2026 Catapult AI. All rights reserved.</p>
+    </footer>
+</body>
+</html>
