@@ -1,0 +1,59 @@
+Catapult AI Website - Quick Setup Guide
+=====================================
+
+✅ WEBSITE IS BUILT AND READY
+
+Location: /Users/tuanvu/catapult-ai/
+
+🎨 Design:
+- Warm cream background (#FAF7F2)
+- Soft charcoal text (#2C2C2C)
+- Terracotta accent (#E07A5F) - warm, not cold tech blue
+- Playfair Display + Inter fonts
+- Human, organic feel
+
+📄 Files Created:
+- index.html (main website)
+- README.md
+- setup-github.sh (automation script)
+
+🚀 TO MAKE IT LIVE:
+
+Option 1: Run the Setup Script (Easiest)
+-----------------------------------------
+1. Open terminal
+2. Run: cd /Users/tuanvu/catapult-ai && chmod +x setup-github.sh && ./setup-github.sh
+3. Go to https://github.com/vuvo316/catapult-ai
+4. Enable GitHub Pages in Settings
+
+Option 2: Manual Git Commands
+-----------------------------
+cd /Users/tuanvu/catapult-ai
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/vuvo316/catapult-ai.git
+git push -u origin main
+
+🌐 Then Enable GitHub Pages:
+----------------------------
+1. Visit: https://github.com/vuvo316/catapult-ai
+2. Click "Settings" tab
+3. Click "Pages" in left sidebar
+4. Under "Build and deployment":
+   - Source: Deploy from a branch
+   - Branch: main
+   - Folder: / (root)
+5. Click "Save"
+6. Wait 2-3 minutes
+7. Your site will be live at:
+   https://vuvo316.github.io/catapult-ai/
+
+📋 For Stripe:
+-------------
+Business Name: Catapult AI
+Website: https://vuvo316.github.io/catapult-ai/
+Statement Descriptor: CATAPULT AI
+
+✅ This URL is 100% valid for Stripe verification
